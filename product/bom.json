@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "bom_ready": true,
+  "items": [
+    {
+      "id": "shell",
+      "role": "mechanical",
+      "name": "小号半圆柱条纹外盒，101.5×101.5 mm基础主体、5 mm主壁、凸条直径6 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "case",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色；四个圆角各增加4条同款半圆柱，壳盖整圈闭合对齐；主体顶底取消大圆角，表面平整",
+      "variant": "standard"
+    },
+    {
+      "id": "tray",
+      "role": "mechanical",
+      "name": "四格内盒，90.5×90.5×117 mm、内深115 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "inner",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "lid",
+      "role": "mechanical",
+      "name": "半圆柱条纹圆角翻盖，101.5×101.5 mm基础主体、凸条直径6 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "lid",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色；四个圆角各增加4条同款半圆柱，壳盖整圈闭合对齐；主体顶底取消大圆角，表面平整",
+      "variant": "standard"
+    },
+    {
+      "id": "links",
+      "role": "mechanical",
+      "name": "连杆，孔距80.25662 mm、截面10×3.5 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "rod_l/rod_r",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "hinge_pins",
+      "role": "mechanical",
+      "name": "D形铰链销，长20 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "hinge_l/hinge_r",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "upper_pins",
+      "role": "mechanical",
+      "name": "D形盖端销，长10 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "upper_l/upper_r",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "lower_pins",
+      "role": "mechanical",
+      "name": "D形内盒销，长7.75 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "lower_l/lower_r",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "slider",
+      "role": "mechanical",
+      "name": "前锁止滑块，20×10×2.2 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "slider",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "ball",
+      "role": "mechanical",
+      "name": "球形前滑钮，10×10×7.5 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "ball",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色",
+      "variant": "standard"
+    },
+    {
+      "id": "lock_pin",
+      "role": "mechanical",
+      "name": "圆柱按钮连接销，长10.5 mm、直径4.8 mm（白色FDM PLA，竖直打印）",
+      "quantity": 1,
+      "part_number": "lock_pin",
+      "source": "project",
+      "selection_reason": "适配101.5×101.5 mm四格半圆柱条纹升降收纳盒，参数化实体建模，可编辑尺寸与配合细节；v8统一白色；配合球钮向外移4 mm，保持孔内插入深度",
+      "variant": "standard"
+    },
+    {
+      "id": "filament",
+      "role": "material",
+      "name": "1.75 mm白色PLA打印耗材，1 kg卷装",
+      "quantity": 1,
+      "source": "generic",
+      "variant": "standard"
+    },
+    {
+      "id": "large_shell",
+      "role": "mechanical",
+      "name": "大号光面外盒，152.25×152.25 mm主体、5 mm主壁（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "case",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_tray",
+      "role": "mechanical",
+      "name": "大号九宫格内盒，141.25×141.25×117 mm、底板3 mm、隔板2.4 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "inner",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_lid",
+      "role": "mechanical",
+      "name": "大号光面翻盖，152.25×152.25 mm主体、7.25 mm主壁（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "lid",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_links",
+      "role": "mechanical",
+      "name": "大号款 连杆，孔距80.25662 mm、截面10×3.5 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "rod_l/rod_r",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_hinge_pins",
+      "role": "mechanical",
+      "name": "大号款 D形铰链销，长20 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "hinge_l/hinge_r",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_upper_pins",
+      "role": "mechanical",
+      "name": "大号款 D形盖端销，长10 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "upper_l/upper_r",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_lower_pins",
+      "role": "mechanical",
+      "name": "大号款 D形内盒销，长7.75 mm、外径4.8 mm（白色FDM PLA）",
+      "quantity": 2,
+      "part_number": "lower_l/lower_r",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_slider",
+      "role": "mechanical",
+      "name": "大号款 前锁止滑块，20×10×2.2 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "slider",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_ball",
+      "role": "mechanical",
+      "name": "大号款 球形前滑钮，10×10×7.5 mm（白色FDM PLA）",
+      "quantity": 1,
+      "part_number": "ball",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_lock_pin",
+      "role": "mechanical",
+      "name": "大号款 圆柱按钮连接销，长6.5 mm、直径4.8 mm（白色FDM PLA，竖直打印）",
+      "quantity": 1,
+      "part_number": "lock_pin",
+      "source": "project",
+      "selection_reason": "适配152.25×152.25 mm九宫格光面升降收纳盒；连接点按大号布局布置，销轴和运动间隙保持实际尺寸；v8统一白色",
+      "variant": "large",
+      "design_id": "brush_box_large"
+    },
+    {
+      "id": "large_filament",
+      "role": "material",
+      "name": "1.75 mm白色PLA打印耗材，1 kg卷装",
+      "quantity": 2,
+      "source": "generic",
+      "variant": "large",
+      "selection_reason": "九宫格款实心几何体积约1.246 L，按PLA密度估算约1.55 kg，预留支撑与试件余量，实际耗材以切片为准"
+    }
+  ]
+}

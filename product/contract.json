@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "artifact_level": "assembly",
+  "deliverable_intent": "printable_part",
+  "summary": "v8 white linked lifting brush boxes: small four-cell with continuous aligned fluting around all four corners on body and lid, flat top/bottom, and large smooth nine-cell",
+  "required_interfaces": [
+    {
+      "id": "lid_lift",
+      "kind": "mechanical",
+      "description": "盖子通过左右连杆带动导向内筒升降",
+      "source": "user_requested",
+      "required": true
+    }
+  ],
+  "external_references": [
+    {
+      "id": "mechanism_geometry",
+      "source": "existing_workspace",
+      "description": "机构网格及尺寸测量资料",
+      "path": "product/references/source-stl-inventory.json"
+    }
+  ],
+  "assembly_story": {
+    "installation": "装入内筒，装盖子和双连杆，插入销轴",
+    "maintenance": "拆销后取出内筒清洁",
+    "user_access": [
+      "翻盖",
+      "升降内筒"
+    ]
+  },
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "enclosure",
+        "design_id": "brush_box",
+        "description": "v8 small white four-cell box: aligned full-height 6 mm semicylinder ribs around all four corners and faces on body and lid; main top/bottom fillets removed; capsule slot and extended button",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "lid_lift"
+        ],
+        "reference_ids": [
+          "mechanism_geometry"
+        ]
+      },
+      {
+        "role": "large_enclosure",
+        "design_id": "brush_box_large",
+        "description": "v8 white smooth nine-cell brush box, body plan 152.25 by 152.25 mm",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "lid_lift"
+        ],
+        "reference_ids": [
+          "mechanism_geometry"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}

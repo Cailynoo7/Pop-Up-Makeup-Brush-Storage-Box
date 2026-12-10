@@ -1,0 +1,242 @@
+{
+  "units": "mm",
+  "product_class": "mechanical",
+  "design_id": "brush_box",
+  "shell": {
+    "width": 101.5,
+    "depth": 101.5,
+    "height": 192.5,
+    "corner_radius": 10,
+    "wall": 5,
+    "floor": 4.5
+  },
+  "lid": {
+    "height": 35,
+    "wall": 7.25,
+    "floor": 5,
+    "closed_top_z": 227.75,
+    "seam": 0.25
+  },
+  "tray": {
+    "width": 90.5,
+    "depth": 90.5,
+    "height": 117,
+    "floor": 2,
+    "wall": 1.75,
+    "partition": 1.5,
+    "compartments": 4,
+    "inner_depth": 115
+  },
+  "kinematics": {
+    "hinge_y": 56.75,
+    "hinge_z": 192.5,
+    "tray_pivot_y": 5,
+    "link_center_x": [
+      -41.75,
+      41.75
+    ],
+    "link_length": 80.25661966467315,
+    "angle_range": [
+      0,
+      89.0749606106506
+    ],
+    "lift": 69.50661966467315,
+    "closed_bottom_z": 5.24338033532685,
+    "open_bottom_z": 74.75
+  },
+  "closed_envelope": [
+    107.5,
+    124.1,
+    227.75
+  ],
+  "connections": [
+    {
+      "id": "hinge_left",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "hinge_right",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "link_upper_left",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "link_upper_right",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "link_lower_left",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "link_lower_right",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "button_pin",
+      "implementation": "free",
+      "type": "printed sliding pin in measured bore"
+    },
+    {
+      "id": "tray_guide",
+      "implementation": "free",
+      "type": "front peg in vertical slot and 0.5 mm shell running gap"
+    },
+    {
+      "id": "open_retention",
+      "implementation": "free",
+      "type": "front sliding plate supports raised tray peg"
+    }
+  ],
+  "printer": {
+    "bed": [
+      220,
+      220,
+      250
+    ],
+    "nozzle": 0.4,
+    "layer": 0.2
+  },
+  "detail_rounding": {
+    "link_edge_radius": 0.25,
+    "slider_edge_radius": 0.2,
+    "knob_base_edge_radius": 0.2,
+    "pin_end_radius": 0.15
+  },
+  "model_representation": "parametric_brep_all_14_parts",
+  "button_connection_pin": {
+    "cross_section": "circular",
+    "diameter_mm": 4.8,
+    "length_mm": 10.5,
+    "end_round_mm": 0.15,
+    "print_orientation": "axis_vertical",
+    "source": "user",
+    "extension_mm": 4
+  },
+  "variants": {
+    "standard": {
+      "design_id": "brush_box",
+      "body_plan": [
+        101.5,
+        101.5
+      ],
+      "surface": {
+        "type": "vertical_adjacent_semicylinder_ribs",
+        "radius_mm": 3,
+        "pitch_mm": 5.98,
+        "count_per_face": 13,
+        "projection_mm": 3,
+        "end_round_mm": 0.6,
+        "body_z_range_mm": [
+          0,
+          192.5
+        ],
+        "lid_local_z_range_mm": [
+          0,
+          35
+        ],
+        "lid_and_body_aligned": true,
+        "hinge_local_clearance_radius_mm": 5.35,
+        "corner_coverage": "all_four",
+        "columns_per_corner": 4,
+        "corner_angular_pitch_deg": 30,
+        "total_columns_each_shell": 68,
+        "main_top_bottom_fillet_mm": 0,
+        "main_rim_fillet_mm": 0
+      },
+      "closed_envelope": [
+        107.5,
+        124.1,
+        227.75
+      ],
+      "decorated_plan": [
+        107.5,
+        107.5
+      ],
+      "button_slot": {
+        "profile": "capsule",
+        "overall_length_mm": 16,
+        "width_mm": 6,
+        "centre_xz_mm": [
+          -5,
+          179.25
+        ],
+        "cut_after_flutes": true
+      }
+    },
+    "large": {
+      "design_id": "brush_box_large",
+      "body_plan": [
+        152.25,
+        152.25
+      ],
+      "closed_envelope": [
+        152.25,
+        170.85,
+        227.75
+      ],
+      "shell_wall": 5,
+      "shell_floor": 4.5,
+      "tray": {
+        "width": 141.25,
+        "depth": 141.25,
+        "height": 117,
+        "wall": 2.4,
+        "floor": 3,
+        "divider": 2.4,
+        "compartments": 9,
+        "grid": [
+          3,
+          3
+        ],
+        "nominal_cell_clear_width": 43.88333333333333
+      },
+      "kinematics": {
+        "hinge_y": 82.125,
+        "hinge_z": 192.5,
+        "tray_pivot_y": 30.375,
+        "link_center_x": [
+          -67.125,
+          67.125
+        ],
+        "link_length": 80.25661966467315,
+        "lift": 69.50661966467315
+      },
+      "print_bounds": {
+        "case": [
+          152.25,
+          163.25,
+          197.5
+        ],
+        "inner": [
+          141.25,
+          143.25,
+          117
+        ],
+        "lid": [
+          152.25,
+          163.25,
+          40.25
+        ]
+      },
+      "support_details": "内盒侧耳采用45度斜撑，杆槽局部保留1.75 mm侧壁；底部圆角、铰链及盖内托架需局部支撑",
+      "surface": {
+        "type": "smooth"
+      },
+      "button_connection_pin_length_mm": 6.5
+    }
+  },
+  "appearance": {
+    "version": "v8",
+    "all_parts_colour": "white",
+    "srgb_hex": "#f4f4f2"
+  }
+}

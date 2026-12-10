@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "case",
+      "label": "case",
+      "cells": [
+        {
+          "id": "case",
+          "target": "case",
+          "order": 0,
+          "path": "design/brush_box/source/parts/case/000-case.py",
+          "sha256": "c5b3b2bfb247c83d40d1d47792376a4f72572bf942e4a77ed13f42538022d546"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "inner",
+      "label": "inner",
+      "cells": [
+        {
+          "id": "inner",
+          "target": "inner",
+          "order": 0,
+          "path": "design/brush_box/source/parts/inner/000-inner.py",
+          "sha256": "30523da1ce8dd86d81256d28a1de42e4a0e1ff9777577396aab193a1e99cf6ef"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "lid",
+      "label": "lid",
+      "cells": [
+        {
+          "id": "lid",
+          "target": "lid",
+          "order": 0,
+          "path": "design/brush_box/source/parts/lid/000-lid.py",
+          "sha256": "336aa5d1c0163fb22fba5b0a34ad7441ae1d663341e61661f4c048ad7477be59"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "hinge_l",
+      "label": "hinge_l",
+      "cells": [
+        {
+          "id": "hinge_l",
+          "target": "hinge_l",
+          "order": 0,
+          "path": "design/brush_box/source/parts/hinge_l/000-hinge_l.py",
+          "sha256": "8b59903682e55681552842c0d9cd9f0dc48127f86f63417ca0fd030b7234c0ed"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "hinge_r",
+      "label": "hinge_r",
+      "cells": [
+        {
+          "id": "hinge_r",
+          "target": "hinge_r",
+          "order": 0,
+          "path": "design/brush_box/source/parts/hinge_r/000-hinge_r.py",
+          "sha256": "18a408019a29e5bbf87d318fff9738f82571bfb4b67bdb2c8d6712dad33a08fc"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "upper_l",
+      "label": "upper_l",
+      "cells": [
+        {
+          "id": "upper_l",
+          "target": "upper_l",
+          "order": 0,
+          "path": "design/brush_box/source/parts/upper_l/000-upper_l.py",
+          "sha256": "2f2c1f93b08a975f81f44aae8503ad0cd9c486cc8230757ee15c44ee975834b3"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "upper_r",
+      "label": "upper_r",
+      "cells": [
+        {
+          "id": "upper_r",
+          "target": "upper_r",
+          "order": 0,
+          "path": "design/brush_box/source/parts/upper_r/000-upper_r.py",
+          "sha256": "467566fa9162f5c67bfcc791f43b0380640cb0f66883533988cc9e3a83c23322"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "lower_l",
+      "label": "lower_l",
+      "cells": [
+        {
+          "id": "lower_l",
+          "target": "lower_l",
+          "order": 0,
+          "path": "design/brush_box/source/parts/lower_l/000-lower_l.py",
+          "sha256": "796b731df349d23926fe5063b360d0a50f68a62f2537eefa0decea81dc6259fd"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "lower_r",
+      "label": "lower_r",
+      "cells": [
+        {
+          "id": "lower_r",
+          "target": "lower_r",
+          "order": 0,
+          "path": "design/brush_box/source/parts/lower_r/000-lower_r.py",
+          "sha256": "28335609c89ead3d6e1d30927f619fecfb3fae83b1cf7e3d5332092a4d60044b"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "rod_l",
+      "label": "rod_l",
+      "cells": [
+        {
+          "id": "rod_l",
+          "target": "rod_l",
+          "order": 0,
+          "path": "design/brush_box/source/parts/rod_l/000-rod_l.py",
+          "sha256": "85e9ce1925a241391673592ba2e09d597a847b4cef1a604f76e90ebbaeae68c9"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "rod_r",
+      "label": "rod_r",
+      "cells": [
+        {
+          "id": "rod_r",
+          "target": "rod_r",
+          "order": 0,
+          "path": "design/brush_box/source/parts/rod_r/000-rod_r.py",
+          "sha256": "d6580c2fec4dd1fde7c0d2053ae59575607e4f213d2f38dd888a8301a2d78828"
+        }
+      ],
+      "dependencies": [
+        "case"
+      ]
+    },
+    {
+      "id": "slider",
+      "label": "slider",
+      "cells": [
+        {
+          "id": "slider",
+          "target": "slider",
+          "order": 0,
+          "path": "design/brush_box/source/parts/slider/000-slider.py",
+          "sha256": "ff7a026ab5ed5480451f9619097729a1765cdc9b1702dfff7177d52279676481"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "ball",
+      "label": "ball",
+      "cells": [
+        {
+          "id": "ball",
+          "target": "ball",
+          "order": 0,
+          "path": "design/brush_box/source/parts/ball/000-ball.py",
+          "sha256": "e95f71e31a2f812f878ba493c95ed0e98e4499f6319068d32fc8db48a4b64e64"
+        }
+      ],
+      "dependencies": [
+        "case",
+        "slider"
+      ]
+    },
+    {
+      "id": "lock_pin",
+      "label": "lock_pin",
+      "cells": [
+        {
+          "id": "lock_pin",
+          "target": "lock_pin",
+          "order": 0,
+          "path": "design/brush_box/source/parts/lock_pin/000-lock_pin.py",
+          "sha256": "acc84cdca99ad3f5473a89308d87e3b7bd10e465fe1cb549f466a02721c961d7"
+        }
+      ],
+      "dependencies": [
+        "case",
+        "slider"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "case",
+      "target": "case",
+      "label": "v8 小号半圆柱条纹外盒",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "cdfd39b5caa845919177b05687704a7055e67b1c7f0540a0cd3530d9778d965e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "inner",
+      "target": "inner",
+      "label": "四格升降内盒",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "3d34f18800e0899dc3735d9b90d4dfdeb6303ecd2d2e95af3b71ed08e3ce0d0d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid",
+      "target": "lid",
+      "label": "v8 半圆柱条纹翻盖",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        -1
+      ],
+      "kind": "generated",
+      "shapeHash": "38ce92d4ad8a2d260c4769e8d88ec100e26fac05bc573d71b98d2f648400b3f4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "hinge_l",
+      "target": "hinge_l",
+      "label": "左铰链销20mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "0170151740075e628607c2bb0ac4710035730203ba0caa32888a55b18b60131c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "hinge_r",
+      "target": "hinge_r",
+      "label": "右铰链销20mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "050029f2979c593c2581959de5b9e65cfa6afa39d77078c9dfec67525600924b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "upper_l",
+      "target": "upper_l",
+      "label": "左盖端销10mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "b9b14840d7ecef603290e576f5b9f50da816360269a0c31f4ea4510f141c0d82",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "upper_r",
+      "target": "upper_r",
+      "label": "右盖端销10mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "0aa53547a0002a9fa487f2a8002f86c1f5cec5dadb6865e8638daf1834e4b2ca",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lower_l",
+      "target": "lower_l",
+      "label": "左内盒销7.75mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "709c923a158716397055fdd19518bd940180406b1fef55990531848b79f35592",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lower_r",
+      "target": "lower_r",
+      "label": "右内盒销7.75mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "fe3458693130284f1a6720c86bf7d5b9d8658ac60a8606f1d7467b914fc1d5e2",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rod_l",
+      "target": "rod_l",
+      "label": "左连杆",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        -1,
+        0,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "341f949589f6a316278d49698665f980a9b216cf2cc753f800d293a85041054b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "rod_r",
+      "target": "rod_r",
+      "label": "右连杆",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        -1,
+        0,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "2896e6d1163258709f89d715b9fe9fb3a3e752cad2256371f21f19ed5b4e913c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "slider",
+      "target": "slider",
+      "label": "锁止滑块",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "96b56e506d94b6047dc802e42a0db9aef00df926cffcdb41039aee66632cba9e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "ball",
+      "target": "ball",
+      "label": "球形滑钮",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "f4992dd94c1b78748398bbed5031a62ece4b68cf48620533c543ba2b7cf4cf15",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lock_pin",
+      "target": "lock_pin",
+      "label": "按钮连接销10.5mm",
+      "material": "pla",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "762ad16e75bd1862a66aac49d8afac1d0e049893be6526e4394863e7a1de8eaa",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "mesh_1",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/e5bf0ae4470cc244d2cde427c2103420f06e8f62c123fd596c9572009984c899.stl",
+      "sha256": "e5bf0ae4470cc244d2cde427c2103420f06e8f62c123fd596c9572009984c899",
+      "label": "机构网格1",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/e5bf0ae4470cc244d2cde427c2103420f06e8f62c123fd596c9572009984c899.stl",
+        "declaredSha256": "e5bf0ae4470cc244d2cde427c2103420f06e8f62c123fd596c9572009984c899"
+      }
+    },
+    {
+      "id": "mesh_2",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/babfe4e9cf06c1025c9b260201b61ad6a245f52ac476ea764014ff034cb331c2.stl",
+      "sha256": "babfe4e9cf06c1025c9b260201b61ad6a245f52ac476ea764014ff034cb331c2",
+      "label": "机构网格2",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/babfe4e9cf06c1025c9b260201b61ad6a245f52ac476ea764014ff034cb331c2.stl",
+        "declaredSha256": "babfe4e9cf06c1025c9b260201b61ad6a245f52ac476ea764014ff034cb331c2"
+      }
+    },
+    {
+      "id": "mesh_3",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/ee684d5fb4de49fff8e223089d131902ab9a845f8d2d1a4797267b0daea478d1.stl",
+      "sha256": "ee684d5fb4de49fff8e223089d131902ab9a845f8d2d1a4797267b0daea478d1",
+      "label": "机构网格3",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/ee684d5fb4de49fff8e223089d131902ab9a845f8d2d1a4797267b0daea478d1.stl",
+        "declaredSha256": "ee684d5fb4de49fff8e223089d131902ab9a845f8d2d1a4797267b0daea478d1"
+      }
+    },
+    {
+      "id": "mesh_4",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/51080126aaec7b44e8834c510c79fae7abccea1335f9391b24aa9fadc83c7dee.stl",
+      "sha256": "51080126aaec7b44e8834c510c79fae7abccea1335f9391b24aa9fadc83c7dee",
+      "label": "机构网格4",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/51080126aaec7b44e8834c510c79fae7abccea1335f9391b24aa9fadc83c7dee.stl",
+        "declaredSha256": "51080126aaec7b44e8834c510c79fae7abccea1335f9391b24aa9fadc83c7dee"
+      }
+    },
+    {
+      "id": "mesh_5",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/926d00a44ead62aa259cb2029e248494bbc263f7a053ddba830101fe681bc6db.stl",
+      "sha256": "926d00a44ead62aa259cb2029e248494bbc263f7a053ddba830101fe681bc6db",
+      "label": "机构网格5",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/926d00a44ead62aa259cb2029e248494bbc263f7a053ddba830101fe681bc6db.stl",
+        "declaredSha256": "926d00a44ead62aa259cb2029e248494bbc263f7a053ddba830101fe681bc6db"
+      }
+    },
+    {
+      "id": "mesh_6",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/7752d92c1628e085484e7139aa82c0d34be7e0d4556c62aec76edf4461839b99.stl",
+      "sha256": "7752d92c1628e085484e7139aa82c0d34be7e0d4556c62aec76edf4461839b99",
+      "label": "机构网格6",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/7752d92c1628e085484e7139aa82c0d34be7e0d4556c62aec76edf4461839b99.stl",
+        "declaredSha256": "7752d92c1628e085484e7139aa82c0d34be7e0d4556c62aec76edf4461839b99"
+      }
+    },
+    {
+      "id": "mesh_7",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/30a256afd261af34114b59955b7d232644d96ef60c9f596e99f80dde92f5d515.stl",
+      "sha256": "30a256afd261af34114b59955b7d232644d96ef60c9f596e99f80dde92f5d515",
+      "label": "机构网格7",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/30a256afd261af34114b59955b7d232644d96ef60c9f596e99f80dde92f5d515.stl",
+        "declaredSha256": "30a256afd261af34114b59955b7d232644d96ef60c9f596e99f80dde92f5d515"
+      }
+    },
+    {
+      "id": "mesh_8",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/c5ee1a0f60071e4d7a6f3d2dad335dafcbc6594e80a9aced97972b24de14792a.stl",
+      "sha256": "c5ee1a0f60071e4d7a6f3d2dad335dafcbc6594e80a9aced97972b24de14792a",
+      "label": "机构网格8",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/c5ee1a0f60071e4d7a6f3d2dad335dafcbc6594e80a9aced97972b24de14792a.stl",
+        "declaredSha256": "c5ee1a0f60071e4d7a6f3d2dad335dafcbc6594e80a9aced97972b24de14792a"
+      }
+    },
+    {
+      "id": "mesh_9",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/1706994bbf12c0ebcf7706da6b04903bd4018552aaaa36162956f1d172906013.stl",
+      "sha256": "1706994bbf12c0ebcf7706da6b04903bd4018552aaaa36162956f1d172906013",
+      "label": "机构网格9",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/1706994bbf12c0ebcf7706da6b04903bd4018552aaaa36162956f1d172906013.stl",
+        "declaredSha256": "1706994bbf12c0ebcf7706da6b04903bd4018552aaaa36162956f1d172906013"
+      }
+    },
+    {
+      "id": "mesh_10",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/eb8c40923e5694084a768a0051e912b0751fb795e809ede80bdccf4230af2d5c.stl",
+      "sha256": "eb8c40923e5694084a768a0051e912b0751fb795e809ede80bdccf4230af2d5c",
+      "label": "机构网格10",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/eb8c40923e5694084a768a0051e912b0751fb795e809ede80bdccf4230af2d5c.stl",
+        "declaredSha256": "eb8c40923e5694084a768a0051e912b0751fb795e809ede80bdccf4230af2d5c"
+      }
+    },
+    {
+      "id": "mesh_11",
+      "kind": "stl",
+      "path": "design/brush_box/source/assets/43fc0845a4627502cb30d95c3eba633f73ef1fbf730dbbb590469fb12ddeeea8.stl",
+      "sha256": "43fc0845a4627502cb30d95c3eba633f73ef1fbf730dbbb590469fb12ddeeea8",
+      "label": "机构网格11",
+      "provenance": {
+        "sourcePath": "design/brush_box/source/assets/43fc0845a4627502cb30d95c3eba633f73ef1fbf730dbbb590469fb12ddeeea8.stl",
+        "declaredSha256": "43fc0845a4627502cb30d95c3eba633f73ef1fbf730dbbb590469fb12ddeeea8"
+      }
+    }
+  ],
+  "fits": [],
+  "updatedAt": "2026-12-10T08:01:30.989Z",
+  "parameters": {
+    "case": {
+      "opening_angle": 0,
+      "outer_size": 101.5,
+      "body_height": 192.5,
+      "wall": 5,
+      "floor": 4.5,
+      "corner_radius": 10,
+      "pin_bore_radius": 2.5,
+      "wave_depth": 0.65,
+      "wave_width": 2.6,
+      "wave_pitch": 10,
+      "wave_amplitude": 6,
+      "wave_wavelength": 110,
+      "wave_tilt": 0.6,
+      "wave_bottom_margin": 12,
+      "wave_top_z": 164,
+      "wave_floor_radius": 0.25,
+      "wave_end_margin": 2,
+      "rib_height": 1.2,
+      "rib_width": 5,
+      "rib_pitch": 9,
+      "rib_count_per_face": 9,
+      "rib_amplitude": 1.8,
+      "rib_wavelength": 96,
+      "rib_bottom_z": 8,
+      "rib_top_z": 164,
+      "rib_embed": 0.25,
+      "flute_radius": 2,
+      "flute_pitch": 4,
+      "flute_bottom_z": 8,
+      "flute_top_z": 188,
+      "flute_top_round": 0.65,
+      "flute_lead_radius": 0.1,
+      "button_extension": 4,
+      "column_radius": 3,
+      "column_pitch": 5.98,
+      "flute_end_round": 0.6,
+      "button_slot_length": 16,
+      "button_slot_width": 6,
+      "button_cut_depth": 12,
+      "corner_column_count": 4
+    },
+    "inner": {
+      "installation_x": 0,
+      "tray_size": 90.5,
+      "tray_height": 117,
+      "tray_wall": 1.75,
+      "tray_floor": 2,
+      "divider_thickness": 1.5,
+      "pin_bore_radius": 2.5
+    },
+    "lid": {
+      "installation_x": 0,
+      "outer_size": 101.5,
+      "lid_height": 35,
+      "inner_cavity": 87,
+      "lid_floor": 5,
+      "pin_bore_radius": 2.5
+    },
+    "hinge_l": {
+      "installation_x": 0,
+      "pin_length": 20,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "hinge_r": {
+      "installation_x": 0,
+      "pin_length": 20,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "upper_l": {
+      "installation_x": 0,
+      "pin_length": 10,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "upper_r": {
+      "installation_x": 0,
+      "pin_length": 10,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "lower_l": {
+      "installation_x": 0,
+      "pin_length": 7.75,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "lower_r": {
+      "installation_x": 0,
+      "pin_length": 7.75,
+      "pin_diameter": 4.8,
+      "axis_to_flat": 1.9,
+      "end_round": 0.15
+    },
+    "rod_l": {
+      "installation_x": 0,
+      "link_width": 10,
+      "link_thickness": 3.5,
+      "bore_diameter": 6,
+      "edge_radius": 0.25
+    },
+    "rod_r": {
+      "installation_x": 0,
+      "link_width": 10,
+      "link_thickness": 3.5,
+      "bore_diameter": 6,
+      "edge_radius": 0.25
+    },
+    "slider": {
+      "button_x": 0,
+      "slider_width": 20,
+      "slider_height": 10,
+      "slider_thickness": 2.2,
+      "bore_floor": 0.5,
+      "bore_diameter": 5,
+      "edge_radius": 0.2
+    },
+    "ball": {
+      "installation_x": 0,
+      "knob_radius": 5,
+      "knob_height": 7.5,
+      "bore_diameter": 5,
+      "bore_depth": 2.5,
+      "base_edge_radius": 0.2
+    },
+    "lock_pin": {
+      "installation_x": 0,
+      "pin_length": 9.5,
+      "pin_diameter": 4.8,
+      "end_round": 0.15,
+      "base_pin_length": 6.5
+    }
+  }
+}

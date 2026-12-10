@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "coordinateFrame": "makit-world-z-up",
+  "placements": {
+    "brush_box_large": {
+      "positionMm": [
+        260,
+        0,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ],
+      "rotationOrder": "XYZ"
+    }
+  },
+  "fits": [],
+  "steps": [
+    {
+      "title": "准备四格内盒",
+      "note": "清理两侧耳孔、连杆槽和前方凸销。",
+      "parts": [
+        "brush_box:inner"
+      ]
+    },
+    {
+      "title": "连接左连杆",
+      "note": "7.75 mm销穿内侧耳、连杆和外壁孔，保留自由转动间隙。",
+      "parts": [
+        "brush_box:rod_l",
+        "brush_box:lower_l"
+      ],
+      "from": "-x"
+    },
+    {
+      "title": "连接右连杆",
+      "note": "同样使用7.75 mm销。",
+      "parts": [
+        "brush_box:rod_r",
+        "brush_box:lower_r"
+      ],
+      "from": "+x"
+    },
+    {
+      "title": "将内盒组件滑入外盒",
+      "note": "实际操作将内盒和双杆组件从上方放入外盒；前方凸销对准竖槽。",
+      "parts": [
+        "brush_box:case"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "连接前滑块和球形按钮",
+      "note": "10.5 mm销连接内侧滑块和外侧球钮，确认左右移动10 mm顺畅。 球钮向外突出4 mm，确认不碰半圆柱凸条。",
+      "parts": [
+        "brush_box:slider",
+        "brush_box:ball",
+        "brush_box:lock_pin"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "连接翻盖和两根连杆",
+      "note": "盖端使用两根10 mm销，孔轴对准后入位。",
+      "parts": [
+        "brush_box:lid",
+        "brush_box:upper_l",
+        "brush_box:upper_r"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "装入左右铰链销并试开合",
+      "note": "两根20 mm销从两侧分别装入。空载慢开盖，滑钮向左承托内盒；关盖前托住盖子并向右移滑钮释放。",
+      "parts": [
+        "brush_box:hinge_l",
+        "brush_box:hinge_r"
+      ],
+      "from": "+x"
+    },
+    {
+      "title": "大号：准备九宫格内盒",
+      "note": "清理两侧耳孔、连杆槽和前方凸销。",
+      "parts": [
+        "brush_box_large:inner"
+      ]
+    },
+    {
+      "title": "大号：连接左连杆",
+      "note": "7.75 mm销穿内侧耳、连杆和外壁孔，保留自由转动间隙。",
+      "parts": [
+        "brush_box_large:rod_l",
+        "brush_box_large:lower_l"
+      ],
+      "from": "-x"
+    },
+    {
+      "title": "大号：连接右连杆",
+      "note": "同样使用7.75 mm销。",
+      "parts": [
+        "brush_box_large:rod_r",
+        "brush_box_large:lower_r"
+      ],
+      "from": "+x"
+    },
+    {
+      "title": "大号：将内盒组件滑入外盒",
+      "note": "实际操作将内盒和双杆组件从上方放入外盒；前方凸销对准竖槽。",
+      "parts": [
+        "brush_box_large:case"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "大号：连接前滑块和球形按钮",
+      "note": "6.5 mm销连接内侧滑块和外侧球钮，确认左右移动10 mm顺畅。",
+      "parts": [
+        "brush_box_large:slider",
+        "brush_box_large:ball",
+        "brush_box_large:lock_pin"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "大号：连接翻盖和两根连杆",
+      "note": "盖端使用两根10 mm销，孔轴对准后入位。",
+      "parts": [
+        "brush_box_large:lid",
+        "brush_box_large:upper_l",
+        "brush_box_large:upper_r"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "大号：装入左右铰链销并试开合",
+      "note": "两根20 mm销从两侧分别装入。空载慢开盖，滑钮向左承托内盒；关盖前托住盖子并向右移滑钮释放。",
+      "parts": [
+        "brush_box_large:hinge_l",
+        "brush_box_large:hinge_r"
+      ],
+      "from": "+x"
+    }
+  ],
+  "updatedAt": "2026-12-10T07:40:07.435Z"
+}

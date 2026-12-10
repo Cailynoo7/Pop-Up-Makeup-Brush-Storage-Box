@@ -1,0 +1,16 @@
+c=part('case')
+s=part('slider')
+offset=param('installation_x',0.0)
+radius=param('knob_radius',5.0)
+height=param('knob_height',7.5)
+bore=param('bore_diameter',5.0)
+bore_depth=param('bore_depth',2.5)
+edge=param('base_edge_radius',0.2)
+stock=Pos(0,0,height-radius)*Sphere(radius)
+stock=stock.intersect(Pos(0,0,height)*Box(4*radius,4*radius,2*height))
+stock=fillet(stock.edges().filter_by_position(Axis.Z,0,0),edge)
+stock-=Pos(0,0,bore_depth/2)*Cylinder(bore/2,bore_depth)
+assert len(stock.solids())==1
+body=Pos(s.button_x+offset,-50.85-c.growth,179.25)*Rot(90,0,0)*stock
+body.color=srgb('#f4f4f2')
+publish('ball',body,'球形滑钮',material='pla',process='fdm',print_up='-y')

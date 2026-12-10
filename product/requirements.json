@@ -1,0 +1,209 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "mechanical",
+      "source": "default"
+    },
+    "form_factor": {
+      "value": "Rounded square brush box with a linked lift-up inner tray.",
+      "source": "user"
+    },
+    "manufacturing_method": {
+      "value": "fdm",
+      "source": "default"
+    },
+    "design_direction": {
+      "value": "圆角白色收纳盒，小号四格壳盖侧面为上下齐平且互相对齐的竖直紧邻半圆柱凸条，大号九宫格保留光面",
+      "source": "user"
+    },
+    "closed_height_mm": {
+      "value": 227.75,
+      "source": "research"
+    },
+    "lift_target_mm": {
+      "value": 69.50661966467315,
+      "source": "research"
+    },
+    "opening_angle_deg": {
+      "value": 89.0749606106506,
+      "source": "research"
+    },
+    "brush_length_range_mm": {
+      "value": [
+        120,
+        205
+      ],
+      "source": "default"
+    },
+    "open_retention": {
+      "value": "前滑钮左位承托内盒；右移10 mm释放后关盖",
+      "source": "research"
+    },
+    "printer_bed_mm": {
+      "value": [
+        220,
+        220,
+        250
+      ],
+      "source": "default"
+    },
+    "touch_edges": {
+      "value": "内盒口、隔板顶、连杆、销头和滑钮边缘保持圆润；小盒壳盖主体顶底边按用户要求取消原大圆角，凸条端部保留小圆角；保留功能配合面",
+      "source": "user"
+    },
+    "colour_scheme": {
+      "value": "两个盒子的全部零件统一白色",
+      "source": "user"
+    },
+    "closed_envelope_mm": {
+      "value": [
+        107.5,
+        124.1,
+        227.75
+      ],
+      "source": "research"
+    },
+    "main_body_plan_mm": {
+      "value": [
+        101.5,
+        101.5
+      ],
+      "source": "research"
+    },
+    "tray_depth_preference": {
+      "value": "Make the inner tray deeper.",
+      "source": "user"
+    },
+    "structure_thickness_preference": {
+      "value": "Make the outer shell and links thicker.",
+      "source": "user"
+    },
+    "tray_height_mm": {
+      "value": 117,
+      "source": "default"
+    },
+    "shell_wall_mm": {
+      "value": 5,
+      "source": "research"
+    },
+    "lid_wall_mm": {
+      "value": 7.25,
+      "source": "research"
+    },
+    "link_thickness_mm": {
+      "value": 3.5,
+      "source": "research"
+    },
+    "link_width_mm": {
+      "value": 10,
+      "source": "research"
+    },
+    "compartment_count": {
+      "value": 4,
+      "source": "user"
+    },
+    "retained_models": {
+      "value": "保留标准款和独立的九宫格款，均为完整装配模型",
+      "source": "user"
+    },
+    "lift_mechanism": {
+      "value": "左右双连杆连接翻盖与升降内盒",
+      "source": "user"
+    },
+    "plan_increase_mm": {
+      "value": [
+        10,
+        10
+      ],
+      "source": "user"
+    },
+    "assembly_configuration": {
+      "value": "十四件完整装配，小号四格竖直半圆柱纹、大号九宫格光面，均白色",
+      "source": "user"
+    },
+    "surface_finish": {
+      "value": "小号壳盖四直面和四转角均为对齐的竖直半圆柱凸条，大号壳盖保持光面",
+      "source": "user"
+    },
+    "large_variant_plan_scale": {
+      "value": 1.5,
+      "source": "research"
+    },
+    "large_variant_body_plan_mm": {
+      "value": [
+        152.25,
+        152.25
+      ],
+      "source": "research"
+    },
+    "large_variant_closed_height_mm": {
+      "value": 227.75,
+      "source": "default"
+    },
+    "large_variant_compartments": {
+      "value": 9,
+      "source": "user"
+    },
+    "large_variant_tray_floor_mm": {
+      "value": 3,
+      "source": "default"
+    },
+    "large_variant_divider_mm": {
+      "value": 2.4,
+      "source": "default"
+    },
+    "large_variant_tray_wall_mm": {
+      "value": 2.4,
+      "source": "default"
+    },
+    "current_version": {
+      "value": "v8",
+      "source": "user"
+    },
+    "version_policy": {
+      "value": "从v1起，每次交付一次更新后统一递增为v2、v3等；同一次请求中的调试和验证不重复升版",
+      "source": "user"
+    },
+    "small_flute_diameter_mm": {
+      "value": 6,
+      "source": "default"
+    },
+    "small_flute_pitch_mm": {
+      "value": 5.98,
+      "source": "default"
+    },
+    "small_flute_count_per_face": {
+      "value": 13,
+      "source": "research"
+    },
+    "small_button_extension_mm": {
+      "value": 4,
+      "source": "default"
+    },
+    "small_button_pin_length_mm": {
+      "value": 10.5,
+      "source": "research"
+    },
+    "small_button_clearance": {
+      "value": "滑钮须突出外壳凸条，保持10 mm左右释放行程",
+      "source": "user"
+    },
+    "small_lid_surface": {
+      "value": "盖子四周增加同款半圆柱凸条，闭合时与盒身条纹一一对齐；盒身与盖子凸条分别与各自上下边缘对齐",
+      "source": "user"
+    },
+    "small_button_slot_profile": {
+      "value": "锁止位置凸条沿完整胶囊形孔轮廓切通，不留原先斜切缺口",
+      "source": "user"
+    },
+    "small_corner_surface": {
+      "value": "小盒壳盖四个圆角均铺满同款半圆柱凸条，闭合时整圈纹理上下对齐",
+      "source": "user"
+    },
+    "small_main_top_bottom_edges": {
+      "value": "去掉小盒外壳和盖子主体顶底大圆角，上下表面平整，凸条端部小圆角保留",
+      "source": "user"
+    }
+  },
+  "open_questions": []
+}
