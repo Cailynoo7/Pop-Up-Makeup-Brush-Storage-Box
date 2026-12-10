@@ -12,5 +12,5 @@ stock=fillet(stock.edges().filter_by_position(Axis.Z,0,0),edge)
 stock-=Pos(0,0,bore_depth/2)*Cylinder(bore/2,bore_depth)
 assert len(stock.solids())==1
 body=Pos(s.button_x+offset,-50.85-c.button_extension,179.25)*Rot(90,0,0)*stock
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('ball',body,'球形滑钮',material='pla',process='fdm',print_up='-y')

@@ -235,8 +235,17 @@
     }
   },
   "appearance": {
-    "version": "v8",
-    "all_parts_colour": "white",
-    "srgb_hex": "#f4f4f2"
+    "version": "v9",
+    "colour_by_design": {
+      "brush_box": {
+        "name": "pastel_pink",
+        "srgb_hex": "#edcbd3"
+      },
+      "brush_box_large": {
+        "name": "pastel_blue",
+        "srgb_hex": "#c5ddeb"
+      }
+    },
+    "all_parts_per_design_same_colour": true
   }
 }

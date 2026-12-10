@@ -25,5 +25,5 @@ for side in [-1,1]:
     body-=Pos(side*41.5,5,112.5)*Box(4,12,11)
 body+=Pos(-10,-46.15,112)*Rot(90,0,0)*Cylinder(2.5,2.2)
 body=Pos(offset,0,s.bz-112)*body
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('inner',body,'四格升降内盒',material='pla',process='fdm',print_up='+z')

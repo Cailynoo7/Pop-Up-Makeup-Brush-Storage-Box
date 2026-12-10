@@ -12,7 +12,7 @@
           "target": "case",
           "order": 0,
           "path": "design/brush_box_large/source/parts/case/000-case.py",
-          "sha256": "8252e74307e5fb5e4104936e3315c586304fe3505265facf90733c5e1162874c"
+          "sha256": "39b3fccd0899424b97c905bb76edb770d07457dacae781c6615556c87e71ed40"
         }
       ],
       "dependencies": []
@@ -26,7 +26,7 @@
           "target": "inner",
           "order": 0,
           "path": "design/brush_box_large/source/parts/inner/000-inner.py",
-          "sha256": "ed93104103d6a6dc4e085a79fdbe72d9e5d7b9da23dd9272c30784c41a46fac6"
+          "sha256": "d49bffaa3ddd1c261f6ad5a4cbaed19735d3906caad8b3d39920a1cd299c3ff6"
         }
       ],
       "dependencies": [
@@ -42,7 +42,7 @@
           "target": "lid",
           "order": 0,
           "path": "design/brush_box_large/source/parts/lid/000-lid.py",
-          "sha256": "ab67ef570a4fd60241eec73cc4bf0d103776743cbe173b7f36ddc50e0d26b7e8"
+          "sha256": "1c9758a422cf1f743a6ef5195193cc596c2aee265b436b8a1a0c507ad61d1bbf"
         }
       ],
       "dependencies": [
@@ -58,7 +58,7 @@
           "target": "hinge_l",
           "order": 0,
           "path": "design/brush_box_large/source/parts/hinge_l/000-hinge_l.py",
-          "sha256": "e064d59bce88f37d3103f9e5e7693fe1faa3bbf010fd5bd50d48f704486fa231"
+          "sha256": "ac04956bc5fd3d26304b88b00bea801c888e09d2be88bab924ae198d8dce4d33"
         }
       ],
       "dependencies": [
@@ -74,7 +74,7 @@
           "target": "hinge_r",
           "order": 0,
           "path": "design/brush_box_large/source/parts/hinge_r/000-hinge_r.py",
-          "sha256": "0f639efc9059f65a7a8bb608983da9b86373463fec8cc5e336c1088d2bd5fccb"
+          "sha256": "6bae55b15212207c7e1bd5491993fcb0c3b7d1986a879f06a4f1cf58cc8220ae"
         }
       ],
       "dependencies": [
@@ -90,7 +90,7 @@
           "target": "upper_l",
           "order": 0,
           "path": "design/brush_box_large/source/parts/upper_l/000-upper_l.py",
-          "sha256": "b95ab3dd3c01ed43633df4b6cc10aa23373829274556948df24a3cfea80d655a"
+          "sha256": "123551677c7c896221cef5bd4a6ed7a741d41742e0ff7354994fb6f21df530d5"
         }
       ],
       "dependencies": [
@@ -106,7 +106,7 @@
           "target": "upper_r",
           "order": 0,
           "path": "design/brush_box_large/source/parts/upper_r/000-upper_r.py",
-          "sha256": "66fe6e18b05761637a774cdc849283f4ce2445c3bab8d8442748f703ceeaaddd"
+          "sha256": "bde740bb0b5adfe2d9f43e731dfff6c3223aa948fe1e50e1442957bd85803a15"
         }
       ],
       "dependencies": [
@@ -122,7 +122,7 @@
           "target": "lower_l",
           "order": 0,
           "path": "design/brush_box_large/source/parts/lower_l/000-lower_l.py",
-          "sha256": "2501005701f263ed0a905165ec51f7b4be03cef96cc45a35eb38e042528d7e49"
+          "sha256": "fa030c5001c9b856ac763c0f5ae0257fb376b858e3df90b1b0ad1d00f5749b9a"
         }
       ],
       "dependencies": [
@@ -138,7 +138,7 @@
           "target": "lower_r",
           "order": 0,
           "path": "design/brush_box_large/source/parts/lower_r/000-lower_r.py",
-          "sha256": "9ece0f3f5214b548e084181ec8069d6696bb05562ad04fa8ef3f75e0578a8452"
+          "sha256": "6f5c3abab880ff75f7dc16aecf02ebb82b6150ffd3dd002d2a0739b2a31ec6ca"
         }
       ],
       "dependencies": [
@@ -154,7 +154,7 @@
           "target": "rod_l",
           "order": 0,
           "path": "design/brush_box_large/source/parts/rod_l/000-rod_l.py",
-          "sha256": "840b43505a6a67f3be951920a41b7ee75d64bc65505e872d2fbb402f798919c0"
+          "sha256": "321158da9d4e03c698b94bcac8be55bd93fa8da959bb9a0edd6e27faa0ae96ca"
         }
       ],
       "dependencies": [
@@ -170,7 +170,7 @@
           "target": "rod_r",
           "order": 0,
           "path": "design/brush_box_large/source/parts/rod_r/000-rod_r.py",
-          "sha256": "006dbd789d9b1106bcfb507fbd9c20a2d6f38f740708e937eda65d1213e00e6f"
+          "sha256": "901aae65ac44e3fb7fcbbfb5c098baf0b6fb2293d1c8525cced78c351ef0345f"
         }
       ],
       "dependencies": [
@@ -186,7 +186,7 @@
           "target": "slider",
           "order": 0,
           "path": "design/brush_box_large/source/parts/slider/000-slider.py",
-          "sha256": "8a13f435acbdd5491ed3782fb046529b79d3f5c8aed086c2960730b0a03046d1"
+          "sha256": "e199d508ff2444a5a69a8ae2a8cced771efab3e1713f6a41456bd9e92cd8c4f0"
         }
       ],
       "dependencies": [
@@ -202,7 +202,7 @@
           "target": "ball",
           "order": 0,
           "path": "design/brush_box_large/source/parts/ball/000-ball.py",
-          "sha256": "b1ba12f42e5170e5c54c370bda87525fbc3dad8e165ce87666c4dbd6a6ada866"
+          "sha256": "1d62c8656d9efcf737a94e2b2344d0856f08ca530a3c668473656aee3d1d1fdb"
         }
       ],
       "dependencies": [
@@ -219,7 +219,7 @@
           "target": "lock_pin",
           "order": 0,
           "path": "design/brush_box_large/source/parts/lock_pin/000-lock_pin.py",
-          "sha256": "722bc78f16a2fcf20b9b1701cb540a70fe5a27f61df99bd9063d0bf75cb00643"
+          "sha256": "fdc5d563b8cb4e5cb862b4f53418eb4a2670e2c72ddb456ad9718aaaa214abaa"
         }
       ],
       "dependencies": [
@@ -241,7 +241,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "173a74eaa4bc83fc627876d27f6ce1be67c741fe1afd83c708507f8497fd8160",
+      "shapeHash": "a361c035b1613d5ef98a6e4f841304eebc9ba0cc1268f9e6197ac7b2fa2579ec",
       "transform": {
         "positionMm": [
           0,
@@ -274,7 +274,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "8dff203e7fc9c4aca28444d965ad2af7ad2b5a3137e68b29a42180acea6e4dd5",
+      "shapeHash": "7f1812b4508bca4f0d9b66022a35726fac2c2363f36b27b6508c4db00dc846b2",
       "transform": {
         "positionMm": [
           0,
@@ -307,7 +307,7 @@
         -0.016144
       ],
       "kind": "generated",
-      "shapeHash": "a87d4caa5cfd235ec36358992fc46b0d4dd68bc7f9bfcfc64bd8b40381b5826c",
+      "shapeHash": "f48f9a8a83d31c44238100cb071dc693a3784e18920ca45752f952bf60dfce7b",
       "transform": {
         "positionMm": [
           0,
@@ -340,7 +340,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "1d5e733bc1d602ce90b83f34174b70f745c9ffb72d2a414e3f4eb5b7d7a7307a",
+      "shapeHash": "2e1bc94daa3866c5484bce565f99e80eb3685f8faf700476af96c7e15d88f86f",
       "transform": {
         "positionMm": [
           0,
@@ -373,7 +373,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "076f431fb454b3cb38f89a3e7b6cf5cdd1d5cd7ff7eeb1d96815a01f07efda18",
+      "shapeHash": "2afb761c62aa159524942cde43c49fe0d5401aebca66a2c0b449d2df6f35927a",
       "transform": {
         "positionMm": [
           0,
@@ -406,7 +406,7 @@
         0.016144
       ],
       "kind": "generated",
-      "shapeHash": "3e2f511f0860314d8b5334c38d23b04b8b9f35e3fcdcd26385962fd0158a619e",
+      "shapeHash": "c742af0606530eb4672b59b34b22904fc764a07036e9b7dc3610d07632029036",
       "transform": {
         "positionMm": [
           0,
@@ -439,7 +439,7 @@
         0.016144
       ],
       "kind": "generated",
-      "shapeHash": "7d50d2fec8f294ce73065f2b975b0ee609e19c0fe6f83836b5dc460facab8eae",
+      "shapeHash": "671de5ae0aefdcc4e93b4de8354169187a4783b95dd6e4b0ec56976d2ec06c90",
       "transform": {
         "positionMm": [
           0,
@@ -472,7 +472,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "9dced96350c4a19c6407965cedcb6095294450c72f6821ccc69e28a0bfd78434",
+      "shapeHash": "5eaa8b237cacfa430ea837f59c0cd4d0004363ba78eb59a2032437513870c756",
       "transform": {
         "positionMm": [
           0,
@@ -505,7 +505,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "2464eaa82a1a53403841c344d357850dd79b5328395e17f30eada1e1a2f1662f",
+      "shapeHash": "ac9770c29eb83494a8f1c2694fa71dc83e498d435c57a3441682fc287f0406d9",
       "transform": {
         "positionMm": [
           0,
@@ -538,7 +538,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "4d4bbbd0896a1dca0307d7cf23ce16198eb5fcce02a3237a1c8f2b094bf39d6c",
+      "shapeHash": "6924967fd25ae9c480f74c1f36a8e054e6b55be9d0ba1b9bf10a2b2456f744d3",
       "transform": {
         "positionMm": [
           0,
@@ -571,7 +571,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "b2d2e18a0beafcf601141ca7f8fdeba7094532baeb1c48bedaca93c0df7d6555",
+      "shapeHash": "09471be4cf985947a15ee0d86c92bee693aa524242a601d5d58fccaf13122cd5",
       "transform": {
         "positionMm": [
           0,
@@ -604,7 +604,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "f61ff1866e85696d29cd4d3f084dc7e62a7c76bee3728e884ad1e407bf0f75bc",
+      "shapeHash": "87785bacb0f2e12166b8d5ef002d24595e3aa09d2b569c52b6de9c26abd2ecff",
       "transform": {
         "positionMm": [
           0,
@@ -637,7 +637,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "6e995ec257de84cfbfbcb894df46e5674b5f3fef6639e21f5170d9a3289b6f58",
+      "shapeHash": "182a7c3712289dd90eabc64bc6ec9bee6bd49b0cde7ff0f4fae55c91c276ef99",
       "transform": {
         "positionMm": [
           0,
@@ -670,7 +670,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "24db9ec3cd3edd80e221a0de2b97ed452581686287b4ae2cb43ecc3fef304139",
+      "shapeHash": "15c249c01dd02e3b58a9ae51f63065eda4d235ecffef3d704b3fb6f0b3fb82c1",
       "transform": {
         "positionMm": [
           0,
@@ -694,7 +694,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-12-10T06:13:11.670Z",
+  "updatedAt": "2026-12-10T08:32:40.209Z",
   "parameters": {
     "case": {
       "opening_angle": 89.0749606106506,
@@ -703,7 +703,8 @@
       "wall": 5,
       "floor": 4.5,
       "corner_radius": 10,
-      "pin_bore_radius": 2.5
+      "pin_bore_radius": 2.5,
+      "product_colour": "#c5ddeb"
     },
     "inner": {
       "installation_x": 0,

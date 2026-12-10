@@ -33,5 +33,5 @@ for side in [-1,1]:
 body+=Pos(-10,-46.15-g,112)*Rot(90,0,0)*Cylinder(2.5,2.2)
 body=Pos(offset,0,s.bz-112)*body
 assert len(body.solids())==1
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('inner',body,'大号九宫格升降内盒',material='pla',process='fdm',print_up='+z')

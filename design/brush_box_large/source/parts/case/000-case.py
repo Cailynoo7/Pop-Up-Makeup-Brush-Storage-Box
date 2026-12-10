@@ -33,5 +33,6 @@ body=body.cut(Pos(-5,-49.5-growth,179.25)*extrude(Plane.XZ*SlotOverall(16,6),4,d
 for side in [-1,1]:
     body=body.fuse(Pos(side*(47+growth),by,193.95)*Box(2.5,10,3.1))
 assert len(body.solids())==1
-body.color=srgb('#f4f4f2')
+product_colour=param('product_colour','#c5ddeb')
+body.color=srgb(product_colour)
 publish('case',body,'大号光面外盒',material='pla',process='fdm',print_up='+z')

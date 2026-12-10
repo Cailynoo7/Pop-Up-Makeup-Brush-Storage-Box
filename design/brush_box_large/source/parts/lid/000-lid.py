@@ -30,5 +30,5 @@ for side in [-1,1]:
 closed=Pos(0,0,227.75)*Rot(0,180,0)*stock
 body=Pos(offset,s.hy,s.hz)*Rot(-s.angle,0,0)*Pos(0,-s.hy,-s.hz)*closed
 assert len(body.solids())==1
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('lid',body,'大号光面翻盖',material='pla',process='fdm',print_up=(0,-__import__('math').sin(s.t),-__import__('math').cos(s.t)))

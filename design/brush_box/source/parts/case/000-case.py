@@ -69,5 +69,6 @@ body=body.cut(channel.fuse(guide))
 assert body.is_valid
 assert len(body.solids())==1
 assert body.volume>200000
-body.color=srgb('#f4f4f2')
-publish('case',body,'v8 小号半圆柱条纹外盒',material='pla',process='fdm',print_up='+z')
+product_colour=param('product_colour','#edcbd3')
+body.color=srgb(product_colour)
+publish('case',body,'v9 小号半圆柱条纹外盒',material='pla',process='fdm',print_up='+z')

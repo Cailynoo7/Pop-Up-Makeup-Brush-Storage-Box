@@ -2,7 +2,7 @@
   "version": 2,
   "artifact_level": "assembly",
   "deliverable_intent": "printable_part",
-  "summary": "v8 white linked lifting brush boxes: small four-cell with continuous aligned fluting around all four corners on body and lid, flat top/bottom, and large smooth nine-cell",
+  "summary": "v9 pastel pink and blue linked lifting brush boxes: small four-cell with continuous aligned fluting around all four corners on body and lid, flat top/bottom, and large smooth nine-cell",
   "required_interfaces": [
     {
       "id": "lid_lift",
@@ -34,7 +34,7 @@
       {
         "role": "enclosure",
         "design_id": "brush_box",
-        "description": "v8 small white four-cell box: aligned full-height 6 mm semicylinder ribs around all four corners and faces on body and lid; main top/bottom fillets removed; capsule slot and extended button",
+        "description": "v9 small pastel pink four-cell box: aligned full-height 6 mm semicylinder ribs around all four corners and faces on body and lid; main top/bottom fillets removed; capsule slot and extended button",
         "delivery_target": "printable_part",
         "interface_ids": [
           "lid_lift"
@@ -46,7 +46,7 @@
       {
         "role": "large_enclosure",
         "design_id": "brush_box_large",
-        "description": "v8 white smooth nine-cell brush box, body plan 152.25 by 152.25 mm",
+        "description": "v9 pastel blue smooth nine-cell brush box, body plan 152.25 by 152.25 mm",
         "delivery_target": "printable_part",
         "interface_ids": [
           "lid_lift"

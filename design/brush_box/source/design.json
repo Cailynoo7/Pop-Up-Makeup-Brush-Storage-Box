@@ -12,7 +12,7 @@
           "target": "case",
           "order": 0,
           "path": "design/brush_box/source/parts/case/000-case.py",
-          "sha256": "c5b3b2bfb247c83d40d1d47792376a4f72572bf942e4a77ed13f42538022d546"
+          "sha256": "0a343ae6e3d1d709e24d6b4157cdc6f52ef086d1a9e83db768e6e571889c2410"
         }
       ],
       "dependencies": []
@@ -26,7 +26,7 @@
           "target": "inner",
           "order": 0,
           "path": "design/brush_box/source/parts/inner/000-inner.py",
-          "sha256": "30523da1ce8dd86d81256d28a1de42e4a0e1ff9777577396aab193a1e99cf6ef"
+          "sha256": "1f7120d3b811d4dcf128355eae58a479b38e31ba65fc5ebe8aa002899ac0d310"
         }
       ],
       "dependencies": [
@@ -42,7 +42,7 @@
           "target": "lid",
           "order": 0,
           "path": "design/brush_box/source/parts/lid/000-lid.py",
-          "sha256": "336aa5d1c0163fb22fba5b0a34ad7441ae1d663341e61661f4c048ad7477be59"
+          "sha256": "fbbe05bb9d23eaec3065cb5655aeeb304d7306abe0dc691922c8d4df01a9a9fd"
         }
       ],
       "dependencies": [
@@ -58,7 +58,7 @@
           "target": "hinge_l",
           "order": 0,
           "path": "design/brush_box/source/parts/hinge_l/000-hinge_l.py",
-          "sha256": "8b59903682e55681552842c0d9cd9f0dc48127f86f63417ca0fd030b7234c0ed"
+          "sha256": "af675fb0608314d3deb5b8f353d555ad9726440d52d8af696ed3b41a3927c5ef"
         }
       ],
       "dependencies": [
@@ -74,7 +74,7 @@
           "target": "hinge_r",
           "order": 0,
           "path": "design/brush_box/source/parts/hinge_r/000-hinge_r.py",
-          "sha256": "18a408019a29e5bbf87d318fff9738f82571bfb4b67bdb2c8d6712dad33a08fc"
+          "sha256": "5a8fbfd63b656704dceb361fc23d416cc691aa93ad4310dd6e43a91f2ed66559"
         }
       ],
       "dependencies": [
@@ -90,7 +90,7 @@
           "target": "upper_l",
           "order": 0,
           "path": "design/brush_box/source/parts/upper_l/000-upper_l.py",
-          "sha256": "2f2c1f93b08a975f81f44aae8503ad0cd9c486cc8230757ee15c44ee975834b3"
+          "sha256": "29dc9567c974d714def4dcfa7c22a2d4745114c245dfda8a03d22db60e843b5b"
         }
       ],
       "dependencies": [
@@ -106,7 +106,7 @@
           "target": "upper_r",
           "order": 0,
           "path": "design/brush_box/source/parts/upper_r/000-upper_r.py",
-          "sha256": "467566fa9162f5c67bfcc791f43b0380640cb0f66883533988cc9e3a83c23322"
+          "sha256": "d60d089bb3fd3ad39318651fb98e99eae5bcccc128d3b433503cb38e14f2f451"
         }
       ],
       "dependencies": [
@@ -122,7 +122,7 @@
           "target": "lower_l",
           "order": 0,
           "path": "design/brush_box/source/parts/lower_l/000-lower_l.py",
-          "sha256": "796b731df349d23926fe5063b360d0a50f68a62f2537eefa0decea81dc6259fd"
+          "sha256": "7ace477da2f0f8532ef91d15eb90ea3711bd2cf5fc4ffafc2e0977b1d7e7f2cc"
         }
       ],
       "dependencies": [
@@ -138,7 +138,7 @@
           "target": "lower_r",
           "order": 0,
           "path": "design/brush_box/source/parts/lower_r/000-lower_r.py",
-          "sha256": "28335609c89ead3d6e1d30927f619fecfb3fae83b1cf7e3d5332092a4d60044b"
+          "sha256": "5edb3cac4c5b8e99fd3b61d8209018a95c9cbaf6bfa1840ea8d2de8d033d0116"
         }
       ],
       "dependencies": [
@@ -154,7 +154,7 @@
           "target": "rod_l",
           "order": 0,
           "path": "design/brush_box/source/parts/rod_l/000-rod_l.py",
-          "sha256": "85e9ce1925a241391673592ba2e09d597a847b4cef1a604f76e90ebbaeae68c9"
+          "sha256": "674cd65d2d08017e62cc125a4080f3e63e2db64d4d9e0abeb2d3fc8e93306ef3"
         }
       ],
       "dependencies": [
@@ -170,7 +170,7 @@
           "target": "rod_r",
           "order": 0,
           "path": "design/brush_box/source/parts/rod_r/000-rod_r.py",
-          "sha256": "d6580c2fec4dd1fde7c0d2053ae59575607e4f213d2f38dd888a8301a2d78828"
+          "sha256": "953a4ff3045233c8cc4a2b132293f18143584e44794f13daf0a0f76ccfd81224"
         }
       ],
       "dependencies": [
@@ -186,10 +186,12 @@
           "target": "slider",
           "order": 0,
           "path": "design/brush_box/source/parts/slider/000-slider.py",
-          "sha256": "ff7a026ab5ed5480451f9619097729a1765cdc9b1702dfff7177d52279676481"
+          "sha256": "1d4ce868551f5adcf61796da24b541558e3031b3fb9faa03fd0ea7861b8af7e8"
         }
       ],
-      "dependencies": []
+      "dependencies": [
+        "case"
+      ]
     },
     {
       "id": "ball",
@@ -200,7 +202,7 @@
           "target": "ball",
           "order": 0,
           "path": "design/brush_box/source/parts/ball/000-ball.py",
-          "sha256": "e95f71e31a2f812f878ba493c95ed0e98e4499f6319068d32fc8db48a4b64e64"
+          "sha256": "f69596ac4737f78984a6c33f9e10915ba20021458d52f276d5ca2a546d4ad915"
         }
       ],
       "dependencies": [
@@ -217,7 +219,7 @@
           "target": "lock_pin",
           "order": 0,
           "path": "design/brush_box/source/parts/lock_pin/000-lock_pin.py",
-          "sha256": "acc84cdca99ad3f5473a89308d87e3b7bd10e465fe1cb549f466a02721c961d7"
+          "sha256": "b84e1961f11eb6f8b0e528feb62bcafe95d2e521cbdf76a7f7c9281cffdf9261"
         }
       ],
       "dependencies": [
@@ -230,7 +232,7 @@
     {
       "id": "case",
       "target": "case",
-      "label": "v8 小号半圆柱条纹外盒",
+      "label": "v9 小号半圆柱条纹外盒",
       "material": "pla",
       "process": "fdm",
       "printUp": [
@@ -239,7 +241,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "cdfd39b5caa845919177b05687704a7055e67b1c7f0540a0cd3530d9778d965e",
+      "shapeHash": "bc5ded76fcffb6074dc110f082f45a8947a583f91ef0f530c8889dcb9efb22f0",
       "transform": {
         "positionMm": [
           0,
@@ -272,7 +274,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "3d34f18800e0899dc3735d9b90d4dfdeb6303ecd2d2e95af3b71ed08e3ce0d0d",
+      "shapeHash": "e6a372d5f395734d15bdbb977c8ee48f0ec43c3b8794991019be72a995848315",
       "transform": {
         "positionMm": [
           0,
@@ -296,7 +298,7 @@
     {
       "id": "lid",
       "target": "lid",
-      "label": "v8 半圆柱条纹翻盖",
+      "label": "v9 半圆柱条纹翻盖",
       "material": "pla",
       "process": "fdm",
       "printUp": [
@@ -305,7 +307,7 @@
         -1
       ],
       "kind": "generated",
-      "shapeHash": "38ce92d4ad8a2d260c4769e8d88ec100e26fac05bc573d71b98d2f648400b3f4",
+      "shapeHash": "edfdec42fbaf4c4eafd5dc72fd1d8a464ea88d89e6ac9aacebded61166458722",
       "transform": {
         "positionMm": [
           0,
@@ -338,7 +340,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "0170151740075e628607c2bb0ac4710035730203ba0caa32888a55b18b60131c",
+      "shapeHash": "8a6a08393f494a99fe76d04955df6ba2dd8bfe2819d3af451920c3f35f2ffec5",
       "transform": {
         "positionMm": [
           0,
@@ -371,7 +373,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "050029f2979c593c2581959de5b9e65cfa6afa39d77078c9dfec67525600924b",
+      "shapeHash": "b8ed70cf762994385c9ad12360b515bea380537dbef9b3b7674d73cec9319206",
       "transform": {
         "positionMm": [
           0,
@@ -404,7 +406,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "b9b14840d7ecef603290e576f5b9f50da816360269a0c31f4ea4510f141c0d82",
+      "shapeHash": "e7a4fd435f09f70275c8ee07ba3859e3b2befcf442df1d3839f232c7488deaa6",
       "transform": {
         "positionMm": [
           0,
@@ -437,7 +439,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "0aa53547a0002a9fa487f2a8002f86c1f5cec5dadb6865e8638daf1834e4b2ca",
+      "shapeHash": "00098dcfe42ed30b1a5c8b95c0e75b33f601293578f673d18a2159e9d8d85ffb",
       "transform": {
         "positionMm": [
           0,
@@ -470,7 +472,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "709c923a158716397055fdd19518bd940180406b1fef55990531848b79f35592",
+      "shapeHash": "46a063153c3c1ab3d0387a9e2027ed27ee8bbe67f1034c19c5cf18aab852bdeb",
       "transform": {
         "positionMm": [
           0,
@@ -503,7 +505,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "fe3458693130284f1a6720c86bf7d5b9d8658ac60a8606f1d7467b914fc1d5e2",
+      "shapeHash": "edb9ba40d7ca3918e603f87ab18539c11bffc297e44dfd683ee86c807c702dbd",
       "transform": {
         "positionMm": [
           0,
@@ -536,7 +538,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "341f949589f6a316278d49698665f980a9b216cf2cc753f800d293a85041054b",
+      "shapeHash": "57d8e48cf9e08fdf2c0f247f3d71348788e4bcb7a1b5022b1c84f4dd80bbbd2c",
       "transform": {
         "positionMm": [
           0,
@@ -569,7 +571,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "2896e6d1163258709f89d715b9fe9fb3a3e752cad2256371f21f19ed5b4e913c",
+      "shapeHash": "0006f8a5191c3d71fe8aaf16871c95190f2758583b8c8c7f4b0015396786b7af",
       "transform": {
         "positionMm": [
           0,
@@ -602,7 +604,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "96b56e506d94b6047dc802e42a0db9aef00df926cffcdb41039aee66632cba9e",
+      "shapeHash": "8bf4c6276c8075db0e832ad3300bc04054ff472c3a0517f16eec314c22a1735e",
       "transform": {
         "positionMm": [
           0,
@@ -635,7 +637,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "f4992dd94c1b78748398bbed5031a62ece4b68cf48620533c543ba2b7cf4cf15",
+      "shapeHash": "161aefff25063294346fadf7f91383a7ad15f4aadfcf2e448122d6f2157aa32e",
       "transform": {
         "positionMm": [
           0,
@@ -668,7 +670,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "762ad16e75bd1862a66aac49d8afac1d0e049893be6526e4394863e7a1de8eaa",
+      "shapeHash": "cc07f9234729f52810717d07b6d8705703fdc1b62a04a6f613a596bbcf634322",
       "transform": {
         "positionMm": [
           0,
@@ -814,7 +816,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-12-10T08:01:30.989Z",
+  "updatedAt": "2026-12-10T08:32:28.842Z",
   "parameters": {
     "case": {
       "opening_angle": 0,
@@ -856,7 +858,8 @@
       "button_slot_length": 16,
       "button_slot_width": 6,
       "button_cut_depth": 12,
-      "corner_column_count": 4
+      "corner_column_count": 4,
+      "product_colour": "#edcbd3"
     },
     "inner": {
       "installation_x": 0,

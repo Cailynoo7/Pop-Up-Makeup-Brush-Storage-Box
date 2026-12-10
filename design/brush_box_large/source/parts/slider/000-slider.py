@@ -11,5 +11,5 @@ stock=fillet(stock.edges(),edge)
 stock-=Pos(0,0,(floor+thickness+1)/2)*Cylinder(bore/2,thickness+1-floor)
 assert len(stock.solids())==1
 body=Pos(button_x,-45.8-c.growth,179.25)*Rot(90,0,0)*stock
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('slider',body,'锁止滑块',material='pla',process='fdm',print_up='-y')

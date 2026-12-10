@@ -11,5 +11,5 @@ end_edges=stock.edges().filter_by_position(Axis.X,0,0)+stock.edges().filter_by_p
 stock=fillet(end_edges,edge)
 assert len(stock.solids())==1
 body=Pos(1*(17.75+s.growth)+offset,s.hy,s.hz)*Rot(0,0,0)*stock
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('hinge_r',body,'右铰链销20mm',material='pla',process='fdm',print_up='+z')

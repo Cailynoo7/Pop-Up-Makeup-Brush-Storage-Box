@@ -13,7 +13,7 @@
       "source": "default"
     },
     "design_direction": {
-      "value": "圆角白色收纳盒，小号四格壳盖侧面为上下齐平且互相对齐的竖直紧邻半圆柱凸条，大号九宫格保留光面",
+      "value": "粉蓝双色圆角收纳盒，小号四格壳盖侧面为上下齐平且互相对齐的竖直紧邻半圆柱凸条，大号九宫格保留光面",
       "source": "user"
     },
     "closed_height_mm": {
@@ -52,7 +52,7 @@
       "source": "user"
     },
     "colour_scheme": {
-      "value": "两个盒子的全部零件统一白色",
+      "value": "两款分别采用淡粉色与淡蓝色，各盒全部零件统一配色",
       "source": "user"
     },
     "closed_envelope_mm": {
@@ -118,7 +118,7 @@
       "source": "user"
     },
     "assembly_configuration": {
-      "value": "十四件完整装配，小号四格竖直半圆柱纹、大号九宫格光面，均白色",
+      "value": "十四件完整装配，小号四格竖直半圆柱纹、大号九宫格光面，分别淡粉色、淡蓝色",
       "source": "user"
     },
     "surface_finish": {
@@ -157,7 +157,7 @@
       "source": "default"
     },
     "current_version": {
-      "value": "v8",
+      "value": "v9",
       "source": "user"
     },
     "version_policy": {
@@ -203,6 +203,10 @@
     "small_main_top_bottom_edges": {
       "value": "去掉小盒外壳和盖子主体顶底大圆角，上下表面平整，凸条端部小圆角保留",
       "source": "user"
+    },
+    "variant_colour_assignment": {
+      "value": "小号淡粉色#edcbd3，大号淡蓝色#c5ddeb",
+      "source": "default"
     }
   },
   "open_questions": []

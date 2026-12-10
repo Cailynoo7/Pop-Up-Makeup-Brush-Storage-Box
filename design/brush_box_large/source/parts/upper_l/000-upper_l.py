@@ -11,5 +11,5 @@ end_edges=stock.edges().filter_by_position(Axis.X,0,0)+stock.edges().filter_by_p
 stock=fillet(end_edges,edge)
 assert len(stock.solids())==1
 body=Pos(0,s.hy,s.hz)*Rot(-s.angle,0,0)*Pos(0,-s.hy,-s.hz)*Pos(-1*(35.5+s.growth)+offset,s.by,197.5)*Rot(0,0,180)*stock
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('upper_l',body,'左盖端销10mm',material='pla',process='fdm',print_up=(0,__import__('math').sin(s.t),__import__('math').cos(s.t)))

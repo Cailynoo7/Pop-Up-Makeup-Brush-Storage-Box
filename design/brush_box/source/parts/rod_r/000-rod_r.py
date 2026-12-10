@@ -12,5 +12,5 @@ stock-=Pos(0,0,length)*Rot(0,90,0)*Cylinder(bore/2,thickness+2)
 stock=fillet(stock.edges().filter_by(Axis.X,reverse=True),edge)
 assert len(stock.solids())==1
 body=Pos(1*41.75+offset,5,s.bz)*Rot(s.rod_angle,0,0)*stock
-body.color=srgb('#f4f4f2')
+body.color=srgb(part('case').product_colour)
 publish('rod_r',body,'右连杆',material='pla',process='fdm',print_up='-x')
