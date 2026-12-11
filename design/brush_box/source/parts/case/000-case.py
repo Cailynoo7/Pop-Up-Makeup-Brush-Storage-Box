@@ -71,4 +71,4 @@ assert len(body.solids())==1
 assert body.volume>200000
 product_colour=param('product_colour','#edcbd3')
 body.color=srgb(product_colour)
-publish('case',body,'v9 小号半圆柱条纹外盒',material='pla',process='fdm',print_up='+z')
+publish('case',body,'v10 小号半圆柱条纹外盒',material='pla',process='fdm',print_up='+z')

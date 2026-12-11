@@ -12,7 +12,7 @@
           "target": "case",
           "order": 0,
           "path": "design/brush_box/source/parts/case/000-case.py",
-          "sha256": "0a343ae6e3d1d709e24d6b4157cdc6f52ef086d1a9e83db768e6e571889c2410"
+          "sha256": "87ad8873ba6f317387272d3743bcd4cdff4b8f7d73d91690f71a8f932bf76af9"
         }
       ],
       "dependencies": []
@@ -42,7 +42,7 @@
           "target": "lid",
           "order": 0,
           "path": "design/brush_box/source/parts/lid/000-lid.py",
-          "sha256": "fbbe05bb9d23eaec3065cb5655aeeb304d7306abe0dc691922c8d4df01a9a9fd"
+          "sha256": "063db842b24369b2c077b78e9a86414f11973944d25bb174f85403f74a78cabb"
         }
       ],
       "dependencies": [
@@ -219,7 +219,7 @@
           "target": "lock_pin",
           "order": 0,
           "path": "design/brush_box/source/parts/lock_pin/000-lock_pin.py",
-          "sha256": "b84e1961f11eb6f8b0e528feb62bcafe95d2e521cbdf76a7f7c9281cffdf9261"
+          "sha256": "70496a235673a3180941880efc60689e9979f3b374f3d395b3d370d5292f4380"
         }
       ],
       "dependencies": [
@@ -232,7 +232,7 @@
     {
       "id": "case",
       "target": "case",
-      "label": "v9 小号半圆柱条纹外盒",
+      "label": "v10 小号半圆柱条纹外盒",
       "material": "pla",
       "process": "fdm",
       "printUp": [
@@ -241,7 +241,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "bc5ded76fcffb6074dc110f082f45a8947a583f91ef0f530c8889dcb9efb22f0",
+      "shapeHash": "085b576a962cbb68ed4022018378b15a23884ac76234d9099100b7e61ad00da6",
       "transform": {
         "positionMm": [
           0,
@@ -274,7 +274,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "e6a372d5f395734d15bdbb977c8ee48f0ec43c3b8794991019be72a995848315",
+      "shapeHash": "0aaf51d2321121b8321c85e8086743e007b77eddf3c90fa81d6efdc2f6096c06",
       "transform": {
         "positionMm": [
           0,
@@ -298,7 +298,7 @@
     {
       "id": "lid",
       "target": "lid",
-      "label": "v9 半圆柱条纹翻盖",
+      "label": "v10 半圆柱条纹翻盖",
       "material": "pla",
       "process": "fdm",
       "printUp": [
@@ -307,7 +307,7 @@
         -1
       ],
       "kind": "generated",
-      "shapeHash": "edfdec42fbaf4c4eafd5dc72fd1d8a464ea88d89e6ac9aacebded61166458722",
+      "shapeHash": "241f03097f394958b7b956f09cda297c0a057314e9f8c0a5304fa8ead97ec23b",
       "transform": {
         "positionMm": [
           0,
@@ -340,7 +340,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "8a6a08393f494a99fe76d04955df6ba2dd8bfe2819d3af451920c3f35f2ffec5",
+      "shapeHash": "6beef781b75e43c586dee54b2120ffa0dda5f8c7b4cf02d3d9c74095d46b9251",
       "transform": {
         "positionMm": [
           0,
@@ -373,7 +373,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "b8ed70cf762994385c9ad12360b515bea380537dbef9b3b7674d73cec9319206",
+      "shapeHash": "1e52991a1d99f0613c03921bca47f745052570c866b4ea5db0d81e4a69239034",
       "transform": {
         "positionMm": [
           0,
@@ -406,7 +406,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "e7a4fd435f09f70275c8ee07ba3859e3b2befcf442df1d3839f232c7488deaa6",
+      "shapeHash": "4e867456424da2dc46f2a8e26eb7821647e999e5f4af8841c24a8ba871b70056",
       "transform": {
         "positionMm": [
           0,
@@ -439,7 +439,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "00098dcfe42ed30b1a5c8b95c0e75b33f601293578f673d18a2159e9d8d85ffb",
+      "shapeHash": "5d834bfa98017fbf8155201f6fa44ed341a3f0ec71e55d3a7f83e14c878f9357",
       "transform": {
         "positionMm": [
           0,
@@ -472,7 +472,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "46a063153c3c1ab3d0387a9e2027ed27ee8bbe67f1034c19c5cf18aab852bdeb",
+      "shapeHash": "b46d9e16e0136dbbe616165826f47ec5c13f815cf002454af656a423d2a9b0fd",
       "transform": {
         "positionMm": [
           0,
@@ -505,7 +505,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "edb9ba40d7ca3918e603f87ab18539c11bffc297e44dfd683ee86c807c702dbd",
+      "shapeHash": "52b3599356d5feae19df8e73152e860ad6217cccfad536dbe4289a17921eff5d",
       "transform": {
         "positionMm": [
           0,
@@ -538,7 +538,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "57d8e48cf9e08fdf2c0f247f3d71348788e4bcb7a1b5022b1c84f4dd80bbbd2c",
+      "shapeHash": "0a2d7a38aa09c51444b23dc127463e3ffb189ef10565addd097b68fe6bf6b332",
       "transform": {
         "positionMm": [
           0,
@@ -571,7 +571,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "0006f8a5191c3d71fe8aaf16871c95190f2758583b8c8c7f4b0015396786b7af",
+      "shapeHash": "adc9641fbd50937d55a09dba8a8de751f402d6aa008f0dc893300616533fed45",
       "transform": {
         "positionMm": [
           0,
@@ -604,7 +604,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "8bf4c6276c8075db0e832ad3300bc04054ff472c3a0517f16eec314c22a1735e",
+      "shapeHash": "0356b19a74c494c735bd8a84e1b07141eace900f600ce9c0f15c0f32955ea947",
       "transform": {
         "positionMm": [
           0,
@@ -637,7 +637,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "161aefff25063294346fadf7f91383a7ad15f4aadfcf2e448122d6f2157aa32e",
+      "shapeHash": "fb0d77a9cd83eb9a4e10e30fcac0882cbbd5e72b08bad4c3d054d924cf7f37e2",
       "transform": {
         "positionMm": [
           0,
@@ -670,7 +670,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "cc07f9234729f52810717d07b6d8705703fdc1b62a04a6f613a596bbcf634322",
+      "shapeHash": "cdd5fcdffb23e4efceb3d9d34769b754b6d0ac399d690a395d4f464484fd9104",
       "transform": {
         "positionMm": [
           0,
@@ -816,7 +816,7 @@
     }
   ],
   "fits": [],
-  "updatedAt": "2026-12-10T08:32:28.842Z",
+  "updatedAt": "2026-12-11T03:05:15.637Z",
   "parameters": {
     "case": {
       "opening_angle": 0,
@@ -826,31 +826,6 @@
       "floor": 4.5,
       "corner_radius": 10,
       "pin_bore_radius": 2.5,
-      "wave_depth": 0.65,
-      "wave_width": 2.6,
-      "wave_pitch": 10,
-      "wave_amplitude": 6,
-      "wave_wavelength": 110,
-      "wave_tilt": 0.6,
-      "wave_bottom_margin": 12,
-      "wave_top_z": 164,
-      "wave_floor_radius": 0.25,
-      "wave_end_margin": 2,
-      "rib_height": 1.2,
-      "rib_width": 5,
-      "rib_pitch": 9,
-      "rib_count_per_face": 9,
-      "rib_amplitude": 1.8,
-      "rib_wavelength": 96,
-      "rib_bottom_z": 8,
-      "rib_top_z": 164,
-      "rib_embed": 0.25,
-      "flute_radius": 2,
-      "flute_pitch": 4,
-      "flute_bottom_z": 8,
-      "flute_top_z": 188,
-      "flute_top_round": 0.65,
-      "flute_lead_radius": 0.1,
       "button_extension": 4,
       "column_radius": 3,
       "column_pitch": 5.98,
@@ -953,7 +928,6 @@
     },
     "lock_pin": {
       "installation_x": 0,
-      "pin_length": 9.5,
       "pin_diameter": 4.8,
       "end_round": 0.15,
       "base_pin_length": 6.5

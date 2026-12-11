@@ -48,4 +48,4 @@ assert stock.is_valid and len(stock.solids())==1
 closed=Pos(0,0,227.75)*Rot(0,180,0)*stock
 body=Pos(offset,s.hy,s.hz)*Rot(-s.angle,0,0)*Pos(0,-s.hy,-s.hz)*closed
 body.color=srgb(part('case').product_colour)
-publish('lid',body,'v9 半圆柱条纹翻盖',material='pla',process='fdm',print_up=(0,-__import__('math').sin(s.t),-__import__('math').cos(s.t)))
+publish('lid',body,'v10 半圆柱条纹翻盖',material='pla',process='fdm',print_up=(0,-__import__('math').sin(s.t),-__import__('math').cos(s.t)))

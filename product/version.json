@@ -1,12 +1,12 @@
 {
-  "version": "v9",
-  "version_number": 9,
+  "version": "v10",
+  "version_number": 10,
   "scope": "project",
   "policy": "Increment once per delivered user-requested product update. Intermediate edits and validation share one version.",
   "designs": {
     "brush_box": {
-      "display_name": "v9 淡粉色小号四格条纹盒",
-      "revision": "c071c779b339618b54a852d54d31f1012c81ec8c1b85757f8442aa5fbeed5a19",
+      "display_name": "v10 淡粉色小号四格条纹盒",
+      "revision": "aafc9e99bdcca19bc2e724afa77515c4cb5b6f1c8fdfbad7acce91580ce9f887",
       "body_plan_mm": [
         101.5,
         101.5
@@ -21,7 +21,7 @@
       "colour_hex": "#edcbd3"
     },
     "brush_box_large": {
-      "display_name": "v9 淡蓝色大号九宫格光面盒",
+      "display_name": "v10 淡蓝色大号九宫格光面盒",
       "revision": "b1101eff289398aaaa8857f60da314cdd785884d062aac2f8b4cd27d7ccd8220",
       "body_plan_mm": [
         152.25,

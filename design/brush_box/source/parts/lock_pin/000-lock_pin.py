@@ -1,4 +1,3 @@
-# cell: lock_pin
 c=part('case')
 s=part('slider')
 offset=param('installation_x',0.0)

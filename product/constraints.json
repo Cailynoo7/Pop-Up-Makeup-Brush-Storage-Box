@@ -235,7 +235,7 @@
     }
   },
   "appearance": {
-    "version": "v9",
+    "version": "v10",
     "colour_by_design": {
       "brush_box": {
         "name": "pastel_pink",
